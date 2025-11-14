@@ -1,0 +1,8 @@
+$ python3 -m venv {pfad}
+$ source {pfad_zu_bin/activate}
+
+
+danach kann man Packete mit pip installieren, 
+falls vscode sagt er findet das packet nicht muss man 
+CMD + Shift + P drücken und als Python Interpreter 
+das venv auswählen
